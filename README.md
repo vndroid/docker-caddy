@@ -68,12 +68,6 @@
 - Actually **fun to use**
 - So much more to [discover](https://caddyserver.com/features)
 
-## Supported tags and respective `Dockerfile` links
-
-**2.10**
-
-- [`2.10.2-alpine3.21`](https://github.com/vndroid/docker-caddy/blob/main/Dockerfile)
-
 ## Quick start
 
 The [Caddy website](https://caddyserver.com/docs/) has documentation that includes tutorials, quick-start guides, reference, and more.
